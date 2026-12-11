@@ -4,7 +4,7 @@
 [![Notebook check](https://github.com/espm-157/text-template/actions/workflows/main.yml/badge.svg)](https://github.com/espm-157/text-template/actions/workflows/main.yml)
 
 ## Team Members
-
+Nicolette Hagen
 🦸
 🦹
 

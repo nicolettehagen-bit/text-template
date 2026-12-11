@@ -6,3 +6,6 @@ data/
 .env
 *.egg-info/
 .ipynb_checkpoints/
+NRP_TOKEN=sk-ZVEBT05fhDC07mkWhH3uM3alldBhnIIi
+LAYA_API_KEY=qClvDhV5RQhtmCy2sPUKwwCGvMXNxip8
+LAYA_URL=https://laya.carlboettiger.info

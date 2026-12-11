@@ -1,0 +1,12 @@
+Extraction Summary
+==================
+Sample size (unique rules): 15
+Climate threat: 3/15 = 20.0%
+Climate action: 0/15 = 0.0%
+Evidence audit pass: 15/15 = 100.0%
+
+Delach et al. (2019) benchmarks:
+  Climate threat: 64.0%
+  Climate action: 18.0%
+
+Caveats: See notebook output for detailed comparison limitations.
